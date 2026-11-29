@@ -21,7 +21,7 @@
  },
  "0xInfection/TIDoS-Framework": {
   "stars": 1871,
-  "pushed": "2026-11-27",
+  "pushed": "2026-11-29",
   "archived": false
  },
  "0xRTH/IISRecon": {
@@ -84,7 +84,7 @@
  },
  "Agent-Threat-Rule/agent-threat-rules": {
   "stars": 445,
-  "pushed": "2026-11-28",
+  "pushed": "2026-11-29",
   "archived": false
  },
  "AlessandroZ/LaZagne": {
@@ -194,8 +194,8 @@
   "archived": false
  },
  "CyberStrikeus/CyberStrike": {
-  "stars": 3773,
-  "pushed": "2026-11-27",
+  "stars": 3798,
+  "pushed": "2026-11-28",
   "archived": false
  },
  "CyberStrikeus/bolt": {
@@ -303,7 +303,7 @@
  },
  "EricZimmerman/LECmd": {
   "stars": 351,
-  "pushed": "2026-11-21",
+  "pushed": "2026-11-28",
   "archived": false
  },
  "EricZimmerman/Lnk": {
@@ -328,7 +328,7 @@
  },
  "EricZimmerman/PECmd": {
   "stars": 315,
-  "pushed": "2026-11-21",
+  "pushed": "2026-11-28",
   "archived": false
  },
  "EricZimmerman/Prefetch": {
@@ -396,17 +396,17 @@
  },
  "EricZimmerman/bstrings": {
   "stars": 152,
-  "pushed": "2026-11-21",
+  "pushed": "2026-11-28",
   "archived": false
  },
  "EricZimmerman/evtx": {
   "stars": 380,
-  "pushed": "2026-11-21",
+  "pushed": "2026-11-29",
   "archived": false
  },
  "EricZimmerman/iisGeolocate": {
   "stars": 21,
-  "pushed": "2026-11-21",
+  "pushed": "2026-11-28",
   "archived": false
  },
  "Esc4iCEscEsc/skanuvaty": {
@@ -438,8 +438,8 @@
   "moved_to": "ReversecLabs/needle"
  },
  "Findomain/Findomain": {
-  "stars": 3844,
-  "pushed": "2026-11-27",
+  "stars": 3845,
+  "pushed": "2026-11-28",
   "archived": false
  },
  "FishCodeTech/muteki": {
@@ -535,8 +535,8 @@
   "archived": true
  },
  "JoasASantos/NeuroSploit": {
-  "stars": 1572,
-  "pushed": "2026-11-26",
+  "stars": 1586,
+  "pushed": "2026-11-28",
   "archived": false
  },
  "JohnCoates/flexdecrypt": {
@@ -585,8 +585,8 @@
   "archived": false
  },
  "Kong/insomnia": {
-  "stars": 40198,
-  "pushed": "2026-11-27",
+  "stars": 40203,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "KritantaDev/ktool": {
@@ -703,8 +703,8 @@
   "archived": false
  },
  "NVIDIA/SkillSpector": {
-  "stars": 28018,
-  "pushed": "2026-11-28",
+  "stars": 28151,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "NVIDIA/garak": {
@@ -779,14 +779,14 @@
   "archived": false
  },
  "OWASP/Amass": {
-  "stars": 15568,
-  "pushed": "2026-11-28",
+  "stars": 15574,
+  "pushed": "2026-11-29",
   "archived": false,
   "moved_to": "owasp-amass/amass"
  },
  "OWASP/CheatSheetSeries": {
-  "stars": 34211,
-  "pushed": "2026-11-26",
+  "stars": 34239,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "OWASP/DockSec": {
@@ -806,8 +806,8 @@
   "moved_to": "OWASP/mastg"
  },
  "OpenCTI-Platform/opencti": {
-  "stars": 10464,
-  "pushed": "2026-11-28",
+  "stars": 10467,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "OpenOSINT/OpenOSINT": {
@@ -1048,8 +1048,8 @@
   "archived": false
  },
  "TokTok/c-toxcore": {
-  "stars": 2711,
-  "pushed": "2026-11-28",
+  "stars": 2712,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "Trusted-AI/adversarial-robustness-toolbox": {
@@ -1083,8 +1083,8 @@
   "archived": false
  },
  "Vasco0x4/AIDA": {
-  "stars": 523,
-  "pushed": "2026-11-27",
+  "stars": 522,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "Veil-Framework/Veil": {
@@ -1103,8 +1103,8 @@
   "archived": false
  },
  "WebFuzzing/EvoMaster": {
-  "stars": 811,
-  "pushed": "2026-11-28",
+  "stars": 812,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "WithSecureLabs/IceKube": {
@@ -1227,8 +1227,8 @@
   "archived": false
  },
  "angr/angr": {
-  "stars": 9431,
-  "pushed": "2026-11-28",
+  "stars": 9440,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "ankh2054/windows-pentest": {
@@ -1287,8 +1287,8 @@
   "archived": false
  },
  "awarexone/Agentic-Bug-Hunter": {
-  "stars": 5832,
-  "pushed": "2026-11-12",
+  "stars": 6108,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "azet/thc-tls-dos": {
@@ -1317,8 +1317,8 @@
   "archived": false
  },
  "beenuar/AiSOC": {
-  "stars": 8460,
-  "pushed": "2026-11-28",
+  "stars": 8517,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "berke/wipe": {
@@ -1327,8 +1327,8 @@
   "archived": false
  },
  "berylliumsec/nebula": {
-  "stars": 1170,
-  "pushed": "2026-11-28",
+  "stars": 1171,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "bethgelab/foolbox": {
@@ -1372,8 +1372,8 @@
   "archived": false
  },
  "bridgecrewio/checkov": {
-  "stars": 9177,
-  "pushed": "2026-11-25",
+  "stars": 9182,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "buffer/thug": {
@@ -1418,12 +1418,12 @@
  },
  "chainreactors/cyber-harness": {
   "stars": 439,
-  "pushed": "2026-11-28",
+  "pushed": "2026-11-29",
   "archived": false
  },
  "checkstyle/checkstyle": {
-  "stars": 9673,
-  "pushed": "2026-11-28",
+  "stars": 9674,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "chenjj/espoofer": {
@@ -1457,13 +1457,13 @@
   "archived": false
  },
  "commixproject/commix": {
-  "stars": 5916,
-  "pushed": "2026-11-28",
+  "stars": 5917,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "compiler-explorer/compiler-explorer": {
-  "stars": 19202,
-  "pushed": "2026-11-28",
+  "stars": 19204,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "confident-ai/deepteam": {
@@ -1477,8 +1477,8 @@
   "archived": true
  },
  "cowrie/cowrie": {
-  "stars": 6721,
-  "pushed": "2026-11-27",
+  "stars": 6732,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "crowdsecurity/crowdsec": {
@@ -1507,8 +1507,8 @@
   "archived": false
  },
  "danielmiessler/SecLists": {
-  "stars": 75006,
-  "pushed": "2026-11-28",
+  "stars": 75026,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "davidprowe/BadBlood": {
@@ -1602,8 +1602,8 @@
   "archived": false
  },
  "elementalsouls/Claude-BugHunter": {
-  "stars": 26821,
-  "pushed": "2026-11-28",
+  "stars": 28034,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "epi052/feroxbuster": {
@@ -1699,7 +1699,7 @@
  },
  "firefart/websitewatcher": {
   "stars": 31,
-  "pushed": "2026-11-27",
+  "pushed": "2026-11-28",
   "archived": false
  },
  "fleetcaptain/Turbolist3r": {
@@ -1768,8 +1768,8 @@
   "archived": false
  },
  "google/error-prone": {
-  "stars": 7280,
-  "pushed": "2026-11-27",
+  "stars": 7281,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "google/google-authenticator": {
@@ -1819,8 +1819,8 @@
   "archived": false
  },
  "hashcat/hashcat": {
-  "stars": 27432,
-  "pushed": "2026-11-28",
+  "stars": 27435,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "hephaest0s/usbkill": {
@@ -1855,8 +1855,8 @@
   "archived": false
  },
  "horsicq/Detect-It-Easy": {
-  "stars": 12028,
-  "pushed": "2026-11-28",
+  "stars": 12031,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "hubert3/iSniff-GPS": {
@@ -1929,8 +1929,8 @@
   "archived": true
  },
  "its-a-feature/Mythic": {
-  "stars": 4943,
-  "pushed": "2026-11-25",
+  "stars": 4954,
+  "pushed": "2026-11-28",
   "archived": false
  },
  "ivan-sincek/php-reverse-shell": {
@@ -1965,7 +1965,7 @@
  },
  "jonhadfield/ipscout": {
   "stars": 10,
-  "pushed": "2026-11-22",
+  "pushed": "2026-11-29",
   "archived": false
  },
  "joswr1ght/bss": {
@@ -2045,7 +2045,7 @@
  },
  "kismetwireless/kismet": {
   "stars": 2276,
-  "pushed": "2026-11-28",
+  "pushed": "2026-11-29",
   "archived": false
  },
  "kkamagui/bitleaker": {
@@ -2254,8 +2254,8 @@
   "archived": false
  },
  "morluto/rea": {
-  "stars": 481817,
-  "pushed": "2026-11-28",
+  "stars": 482913,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "morpheuslord/HackBot": {
@@ -2437,8 +2437,8 @@
   "archived": false
  },
  "nmap/nmap": {
-  "stars": 14090,
-  "pushed": "2026-11-24",
+  "stars": 14124,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "nolabs-ai/nono": {
@@ -2483,8 +2483,8 @@
   "archived": false
  },
  "opnsense/core": {
-  "stars": 4832,
-  "pushed": "2026-11-28",
+  "stars": 4833,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "oritera/Cairn": {
@@ -2529,8 +2529,8 @@
   "archived": false
  },
  "peass-ng/PEASS-ng": {
-  "stars": 20901,
-  "pushed": "2026-11-26",
+  "stars": 20911,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "pentestgeek/phishing-frenzy": {
@@ -2539,8 +2539,8 @@
   "archived": false
  },
  "perplexityai/numbat": {
-  "stars": 1182,
-  "pushed": "2026-11-25",
+  "stars": 1187,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "pfsense/pfsense": {
@@ -2549,18 +2549,18 @@
   "archived": false
  },
  "pipelab-org/pipelock": {
-  "stars": 1026,
-  "pushed": "2026-11-28",
+  "stars": 1027,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "pmd/pmd": {
-  "stars": 5545,
-  "pushed": "2026-11-28",
+  "stars": 5546,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "praetorian-inc/augustus": {
   "stars": 330,
-  "pushed": "2026-11-27",
+  "pushed": "2026-11-28",
   "archived": false
  },
  "praetorian-inc/julius": {
@@ -2594,8 +2594,8 @@
   "archived": false
  },
  "projectdiscovery/naabu": {
-  "stars": 6409,
-  "pushed": "2026-11-26",
+  "stars": 6418,
+  "pushed": "2026-11-28",
   "archived": false
  },
  "projectdiscovery/nuclei": {
@@ -2604,13 +2604,13 @@
   "archived": false
  },
  "projectdiscovery/subfinder": {
-  "stars": 14879,
-  "pushed": "2026-11-26",
+  "stars": 14896,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "promptfoo/promptfoo": {
-  "stars": 27776,
-  "pushed": "2026-11-28",
+  "stars": 27806,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "protectai/llm-guard": {
@@ -2624,8 +2624,8 @@
   "archived": false
  },
  "pwndbg/pwndbg": {
-  "stars": 11257,
-  "pushed": "2026-11-28",
+  "stars": 11259,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "pwndoc/pwndoc": {
@@ -2670,8 +2670,8 @@
   "archived": false
  },
  "radareorg/radare2": {
-  "stars": 25524,
-  "pushed": "2026-11-28",
+  "stars": 25535,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "ramkansal/pentestMCP": {
@@ -2851,8 +2851,8 @@
   "archived": false
  },
  "samugit83/redamon": {
-  "stars": 3494,
-  "pushed": "2026-11-25",
+  "stars": 3541,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "savio-code/ghost-phisher": {
@@ -2901,8 +2901,8 @@
   "archived": false
  },
  "sherlock-project/sherlock": {
-  "stars": 118777,
-  "pushed": "2026-11-28",
+  "stars": 119126,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "shieldfy/API-Security-Checklist": {
@@ -3024,8 +3024,8 @@
   "archived": false
  },
  "taranis-ai/taranis-ai": {
-  "stars": 1247,
-  "pushed": "2026-11-27",
+  "stars": 1250,
+  "pushed": "2026-11-28",
   "archived": false
  },
  "tarcisio-marinho/GonnaCry": {
@@ -3140,8 +3140,8 @@
   "archived": false
  },
  "trufflesecurity/truffleHog": {
-  "stars": 29651,
-  "pushed": "2026-11-25",
+  "stars": 29794,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "trustedsec/social-engineer-toolkit": {
@@ -3236,7 +3236,7 @@
  },
  "vyos/vyos-build": {
   "stars": 1332,
-  "pushed": "2026-11-27",
+  "pushed": "2026-11-28",
   "archived": false
  },
  "wallarm/gotestwaf": {
@@ -3285,8 +3285,8 @@
   "archived": false
  },
  "xalgorix/xalgorix": {
-  "stars": 1519,
-  "pushed": "2026-11-28",
+  "stars": 1528,
+  "pushed": "2026-11-29",
   "archived": false
  },
  "xchwarze/Cain": {
